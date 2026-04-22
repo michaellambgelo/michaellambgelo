@@ -2,7 +2,7 @@
 
 ### My name is Michael Lamb
 
-I am a software engineer at C Spire
+I am a software engineer at C Spire and an officer of [C Spire Gaming][csg]
 
 😄 Pronouns: he/him
 
@@ -10,21 +10,9 @@ I am a software engineer at C Spire
 
 📫 How to reach me: `michael at michaellamb.dev`
 
-👁️ I’m working on a Letterboxd Last Four Watched tool 
+👁️ I’m working on multiple apps for michaellamb.dev — check my pins
 
-<!--
-**michaellambgelo/michaellambgelo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💬 Want to chat? [Join my Discord server for michaellamb.dev][discord]
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+[csg]:https://github.com/cspiregaming
 [discord]:https://discord.gg/T2esqjDEVU
