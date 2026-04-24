@@ -15,4 +15,4 @@ I am a software engineer at C Spire and an officer of [C Spire Gaming][csg]
 💬 Want to chat? [Join my Discord server for michaellamb.dev][discord]
 
 [csg]:https://github.com/cspiregaming
-[discord]:https://discord.gg/T2esqjDEVU
+[discord]:https://discord.gg/rHPs3PgX6N
